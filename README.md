@@ -44,4 +44,8 @@ See [AI_LOG.md](AI_LOG.md) and the exported history linked there.
 - Single agent only.
 - Closing-date flags and server actions have no automated tests.
 - Seed dates are relative to the seeding day, so more deals go stale over time.
+<<<<<<< Updated upstream
 - A free Supabase project can pause after inactivity.
+=======
+- A free Supabase project can pause after inactivity.
+>>>>>>> Stashed changes
