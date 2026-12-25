@@ -1,28 +1,23 @@
 # AI Log
 
 ## Tools I used
-- Claude (claude.ai chat): planning, database schema, application code, UI design and debugging.
-- ui-ux-pro-max skill: installed in the project. [Say what you used it for, or "not used".]
+Claude (claude.ai) for planning, schema, code, UI design and debugging. I set up the accounts, ran the code, deployed and tested it.
 
 ## Three prompts that mattered
-1. I pasted the Track 2 brief. Goal: define stages and rules. I used the proposed stages, stale limits and attention order.
-2. I shared sample property records. Goal: a schema and seed data. I ran both and fixed the permission error that followed.
-3. I asked for a minimal, premium real estate design inspired by New Western. I rejected the earlier versions and moved to a white and black editorial layout.
+(Summaries; exact wording is in the history.)
+1. **Scope:** shared the Track 2 brief to define stages and attention rules. I built on the proposal.
+2. **Data:** shared sample property records to shape the schema and seed data, then ran and checked them.
+3. **Design:** asked for a minimal, premium real estate UI. I rejected earlier versions until it was clearer and more refined.
 
 ## Where the AI was wrong
-- The SQL left out table grants. The seed script failed with "permission denied" (42501), and adding grants to service_role fixed it.
-- The screens used `export const dynamic`, which clashed with Cache Components in my Next.js version. The build error showed it, and I turned that setting off.
-- It assumed Tailwind was processing styles. The page was unstyled and the terminal showed "Unknown at rule: @theme". Installing and configuring the PostCSS plugin fixed it.
-- Its first version ignored "Dead" with no reason, with no message. Its own review flagged this, and I added an error message.
+- Its SQL missed table grants. Seeding failed with "permission denied" (42501); adding the grants fixed it.
+- Its pages clashed with my Next.js Cache Components setting. The build error exposed it, and I turned the setting off.
 
 ## How I verified the work
-- 4 Vitest tests on stage moves and attention flags.
-- `npm run build` to catch type and build errors.
-- Manual checks of notes, next steps, stage moves and persistence.
-- [Add only what you did: phone, private window, redeploy, hand-checked totals.]
+Ran the 4 Vitest tests and production builds, and manually checked notes, next steps and stage moves.
 
-## What I did without AI
-[Write this yourself: choices you made, code you read or changed. On a team, what would you not trust AI to do?]
+## How I worked with AI
+AI drafted most of the code and proposed the design rules. I ran each step, reported failures, gave product and UI feedback and applied the fixes. On a team, I would not ship AI database or security changes without review.
 
 ## Full history
-[Share link or file path to the exported chat]
+[[Share link or transcript file](https://claude.ai/share/cb5a8f61-56e2-417d-9796-0cc17609ed91)]
